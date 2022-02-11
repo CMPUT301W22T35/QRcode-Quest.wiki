@@ -1,0 +1,28 @@
+# Home
+
+
+### Members
+
+|    CCID  | Name              |
+| -------- | ----------------- |
+| jdumouch | Jayden Dumouchel  |
+| ageolleg | Althea Geollegue  | 
+| tianming | Tianming Han      |
+| yq4      | Yuchen Qian       |
+| egwhite  | Evan White        |
+| burgosot | Jaime Burgos Oteo |
+
+
+### Milestones
+ - Part 1
+    - [team.txt](https://github.com/CMPUT301W22T35/QRcode-Quest/blob/7bdd8e84b286cbe4fdd7d2b39b19cbc2ad1d3379/doc/team.txt)
+ - Part 2
+    - Backlog
+    - UI/Storyboarding
+    - CRC Cards
+ - Part 3 
+    - TODO
+
+
+##### Wiki style reference
+https://github.com/CMPUT301W21T02/Kotlout/wiki

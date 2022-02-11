@@ -14,7 +14,7 @@
  - Part 1
     - [team.txt](https://github.com/CMPUT301W22T35/QRcode-Quest/blob/7bdd8e84b286cbe4fdd7d2b39b19cbc2ad1d3379/doc/team.txt)
  - Part 2
-    - Backlog
+    - [Backlog](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-2---Backlog)
     - UI/Storyboarding
     - CRC Cards
  - Part 3 

@@ -16,7 +16,7 @@
  - Part 2
     - [Backlog](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-2---Backlog)
     - UI/Storyboarding
-    - CRC Cards
+    - [CRC Cards](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-2---CRC-Cards])
  - Part 3 
     - TODO
 

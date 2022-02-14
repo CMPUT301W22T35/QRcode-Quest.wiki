@@ -26,6 +26,7 @@ Revisions were made based on discussions and decisions made as a group.
 ![Flow3](https://user-images.githubusercontent.com/2926677/153801700-a9df414d-0ae1-4f58-a2e6-a0382fc5fc22.gif)  
 ![Flow3](https://user-images.githubusercontent.com/2926677/153801868-28b613a9-53c2-4dba-9ee0-cea07987eacd.png)  
 [fullsize](https://user-images.githubusercontent.com/2926677/153801868-28b613a9-53c2-4dba-9ee0-cea07987eacd.png)  
+
 ---
 #### View leaderboards -> select user -> select QR code -> write comment
 
@@ -37,7 +38,7 @@ Revisions were made based on discussions and decisions made as a group.
 #### Account creation (first open)
 ![Flow5](https://user-images.githubusercontent.com/2926677/153802362-c2fdeb92-f955-41df-9865-3d314cb40c49.gif)  
 ![Flow5](https://user-images.githubusercontent.com/2926677/153802415-aa9fe243-b59f-4ac2-9b0b-737d1aa25589.png)  
-[fullsize](https://user-images.githubusercontent.com/2926677/153802415-aa9fe243-b59f-4ac2-9b0b-737d1aa25589.png)  
+[fullsize](https://user-images.githubusercontent.com/2926677/153802415-aa9fe243-b59f-4ac2-9b0b-737d1aa25589.png)    
 
 ---
 #### (Owner) Player deletion -> QR Code Search -> QR Code Deletion

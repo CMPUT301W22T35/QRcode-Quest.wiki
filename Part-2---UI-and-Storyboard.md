@@ -1,7 +1,6 @@
 ### Breakdown
 
-The mockups were created by Althea Geollegue and Jaime Burgos Oteo on a Figma page.
-
+The mockups and overall UI Design was created by Althea Geollegue and Jaime Burgos Oteo using Figma.
 Revisions were made based on discussions and decisions made as a group.
 
 The recordings/snapshots were taken by Jayden Dumouchel.

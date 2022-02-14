@@ -5,6 +5,7 @@ Revisions were made based on discussions and decisions made as a group.
 
 The recordings/snapshots were taken by Jayden Dumouchel.
 
+Naturally, some aspects are subject to change.
 
 
 ### Snapshots

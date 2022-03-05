@@ -18,7 +18,7 @@
     - [UI/Storyboarding](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-2---UI-and-Storyboard)
     - [CRC Cards](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-2---CRC-Cards)
  - Part 3 
-    - TODO
+    - [UML Class Diagram](https://lucid.app/publicSegments/view/6f4399b7-db27-45bb-bf6f-08387a369c11/image.png)
 
 
 ##### Wiki style reference

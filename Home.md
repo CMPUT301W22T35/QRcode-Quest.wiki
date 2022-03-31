@@ -10,6 +10,9 @@
 | burgosot | Jaime Burgos Oteo |
 
 
+### Standup Meetings
+- [Standup-Meeting-3-29](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Standup-Meeting-3.29)
+
 ### Milestones
  - Part 1
     - [team.txt](https://github.com/CMPUT301W22T35/QRcode-Quest/blob/7bdd8e84b286cbe4fdd7d2b39b19cbc2ad1d3379/doc/team.txt)

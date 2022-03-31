@@ -11,7 +11,8 @@
 
 
 ### Standup Meetings
-- [Standup-Meeting-3-29](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Standup-Meeting-3.29)
+- [29-Mar-2022](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Standup-Meeting-3.29)
+- [30-Mar-2022](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Standup-Meeting-3.30)
 
 ### Milestones
  - Part 1

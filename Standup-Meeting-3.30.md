@@ -1,4 +1,4 @@
-## Standup Meeting Thuesday March 30
+## Standup Meeting Wednesday March 30
 
 ### Attendance
 

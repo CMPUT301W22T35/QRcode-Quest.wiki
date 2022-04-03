@@ -1,4 +1,4 @@
-## Standup Meeting Thuesday April 1
+## Standup Meeting Friday April 1
 
 ### Attendance
 

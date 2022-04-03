@@ -26,6 +26,6 @@
 
 ### Impediments in the way
 
-- The capture/main branch has google-services.json directed committed into by accident. Jayden has removed the file from main but still switch to either branch may cause issues to google-services.json file.
+- Capture and main branches have google-services.json directed committed into by accident. Jayden has removed the file from main but still switch to either branch may cause issues to google-services.json file.
 - We would like the capture branch to finish and merge to main so we can use it to populate some data to the database, but it's a complicated part of the app and not yet in a state to be merged into main. For example, the capture activity has not been converted to a fragment, making it difficult to be compatible with our navigation component.
 - Capture is not done yet. Jayden and I are not sure how to make intent tests for scanning/bitmaps.

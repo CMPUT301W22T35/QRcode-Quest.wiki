@@ -4,10 +4,9 @@ The mockups and overall UI Design was created by Althea Geollegue and Jaime Burg
 Revisions were made based on discussions and decisions made as a group.
 
 The recordings/snapshots were taken by Jayden Dumouchel.
-Updated snapshots were taken by Althea Geollegue.
 
 Naturally, some aspects are subject to change.
-
+Updated snapshots were taken by Althea Geollegue.
 
 ### Snapshots
 #### Snapping QR -> Decline photo/geodata

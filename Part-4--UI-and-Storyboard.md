@@ -1,6 +1,7 @@
 ### Breakdown
 
 The storyboard was made by Althea Geollegue using Figma.
+
 Snapshots were taken by Althea Geollegue.
 
 ### Snapshots

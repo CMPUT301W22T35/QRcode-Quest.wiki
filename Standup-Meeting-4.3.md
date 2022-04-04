@@ -23,5 +23,5 @@
 
 ### Impediments in the way
  
-- Since we did not use the emulator appraoch and wrote a mock database, we are having some issues. The database mock has code that is difficulty to read and debug and the Jayden is encountering unexpected behavior/failures from the mock database during intent tests.
+- Since we did not use the emulator approach and wrote a mock database, we are having some issues. The database mock has code that is difficulty to read and debug and the Jayden is encountering unexpected behavior/failures from the mock database during intent tests.
 - We had planned to add a button on login activity for entering capture fragment and scan qr code for login. However it would require the login activity to initialize main activity and then go to capture fragment, which may be difficult to implement.

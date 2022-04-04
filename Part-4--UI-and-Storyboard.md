@@ -20,8 +20,8 @@ Updated snapshots were taken by Althea Geollegue.
 ---
 #### Generating profile/login QR Codes
   
-![Account](https://user-images.githubusercontent.com/73453477/161601070-5525091e-1983-478d-8c7c-67d3a23a1ac3.png)
-[fullsize](https://user-images.githubusercontent.com/73453477/161601070-5525091e-1983-478d-8c7c-67d3a23a1ac3.png)
+![Account](https://user-images.githubusercontent.com/73453477/161631822-4f9f8a59-be9b-4a08-9dd8-8aafc2a9672b.png)
+[fullsize](https://user-images.githubusercontent.com/73453477/161631822-4f9f8a59-be9b-4a08-9dd8-8aafc2a9672b.png)
 
 ---
 #### View leaderboards -> select user -> select QR code -> write comment

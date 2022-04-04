@@ -27,8 +27,8 @@
  - Part 3 
     - [Class Diagram](https://user-images.githubusercontent.com/2926677/158234147-8a598d7f-e539-4af9-bac4-a6fea0b4d7f5.png)
  - Part 4
-    - [Backlog](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-4---Backlog)
-    - [UI/Storyboarding](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-4---UI-and-Storyboard)
+    - [Backlog](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-4--Backlog)
+    - [UI/Storyboarding](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-4--UI-and-Storyboard)
     - [Class Diagram]()
 
 

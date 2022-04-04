@@ -17,8 +17,8 @@ Updated snapshots were taken by Althea Geollegue.
 ---
 #### Snapping QR -> viewing in list -> viewing map
   
-![Scenario2](https://user-images.githubusercontent.com/73453477/161601181-499518cf-3373-4dec-b170-e2d6893f84db.png)
-[fullsize](https://user-images.githubusercontent.com/73453477/161601181-499518cf-3373-4dec-b170-e2d6893f84db.png)
+![Scenario2](https://user-images.githubusercontent.com/73453477/161616599-5113e1d1-dbf7-4cc6-a356-8885cf46f1e0.png)
+[fullsize](https://user-images.githubusercontent.com/73453477/161616599-5113e1d1-dbf7-4cc6-a356-8885cf46f1e0.png)
 
 ---
 #### Generating profile/login QR Codes

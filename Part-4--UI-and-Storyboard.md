@@ -25,8 +25,8 @@ Snapshots were taken by Althea Geollegue.
 ---
 #### View leaderboards -> select user -> select QR code -> write comment
   
-![Leaderboard](https://user-images.githubusercontent.com/73453477/161633350-934ab4bd-16d1-40b5-9b57-1352e53fc06d.png)
-[fullsize](https://user-images.githubusercontent.com/73453477/161633350-934ab4bd-16d1-40b5-9b57-1352e53fc06d.png)
+![Leaderboard](https://user-images.githubusercontent.com/73453477/161637046-d6d590c8-0694-4050-ae15-14054f09a0a5.png)
+[fullsize](https://user-images.githubusercontent.com/73453477/161637046-d6d590c8-0694-4050-ae15-14054f09a0a5.png)
 
 ---
 #### Account creation (first open)  

@@ -29,7 +29,7 @@
  - Part 4
     - [Backlog](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-4-Backlog)
     - [UI/Storyboarding](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-4--UI-and-Storyboard)
-    - [Class Diagram]()
+    - [Class Diagram](https://github.com/CMPUT301W22T35/QRcode-Quest/wiki/Part-4-Class-Diagram)
 
 
 

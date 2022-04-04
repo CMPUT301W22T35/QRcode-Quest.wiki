@@ -1,8 +1,7 @@
 ### Breakdown
 
-The updated storyboard was made by Althea Geollegue using Figma.
-
-Updated snapshots were taken by Althea Geollegue.
+The storyboard was made by Althea Geollegue using Figma.
+Snapshots were taken by Althea Geollegue.
 
 ### Snapshots
 #### Snapping QR -> Decline photo/geodata

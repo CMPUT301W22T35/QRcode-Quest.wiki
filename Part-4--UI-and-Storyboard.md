@@ -8,14 +8,14 @@ Updated snapshots were taken by Althea Geollegue.
 ### Snapshots
 #### Snapping QR -> Decline photo/geodata
   
-![Scenario1](https://user-images.githubusercontent.com/73453477/161601240-0b3008ce-610e-4eb0-a402-8d7170eb4e55.png)
-[fullsize](https://user-images.githubusercontent.com/73453477/161601240-0b3008ce-610e-4eb0-a402-8d7170eb4e55.png)
+![Scenario1](https://user-images.githubusercontent.com/73453477/161630898-4fcbc747-517f-4a64-82be-5095810aeee8.png)
+[fullsize](https://user-images.githubusercontent.com/73453477/161630898-4fcbc747-517f-4a64-82be-5095810aeee8.png)
   
 ---
 #### Snapping QR -> viewing in list -> viewing map
   
-![Scenario2](https://user-images.githubusercontent.com/73453477/161616599-5113e1d1-dbf7-4cc6-a356-8885cf46f1e0.png)
-[fullsize](https://user-images.githubusercontent.com/73453477/161616599-5113e1d1-dbf7-4cc6-a356-8885cf46f1e0.png)
+![Scenario2](https://user-images.githubusercontent.com/73453477/161630950-7d8310c7-ad45-4a83-8d4b-7db29d83d306.png)
+[fullsize](https://user-images.githubusercontent.com/73453477/161630950-7d8310c7-ad45-4a83-8d4b-7db29d83d306.png)
 
 ---
 #### Generating profile/login QR Codes

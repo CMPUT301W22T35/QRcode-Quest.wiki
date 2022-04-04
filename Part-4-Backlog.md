@@ -7,8 +7,6 @@ All issues pertaining to the backlog have been completed.
 
 ### Snapshot
 
-#### Project
-
 (Full screen image found [here](https://user-images.githubusercontent.com/2926677/161628880-f8c79923-86cf-40ab-b870-362c9f2f9ee4.png))
 ![backlog](https://user-images.githubusercontent.com/2926677/161628880-f8c79923-86cf-40ab-b870-362c9f2f9ee4.png)
 

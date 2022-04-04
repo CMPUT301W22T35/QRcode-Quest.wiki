@@ -1,7 +1,6 @@
 ### Breakdown
 
-The mockups and overall UI Design was created by Althea Geollegue and Jaime Burgos Oteo using Figma.
-Revisions were made based on discussions and decisions made as a group.
+The updated storyboard was made by Althea Geollegue using Figma.
 
 Updated snapshots were taken by Althea Geollegue.
 
